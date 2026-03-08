@@ -6,7 +6,7 @@ from openai import OpenAI
 load_dotenv()
 
 # Get values from .env
-api_key = os.getenv("OPEN_API_KEY")
+api_key = os.getenv("OPENAI_API_KEY")
 model_name = os.getenv("OPENAI_MODEL")
 
 # Create OpenAI client
@@ -27,5 +27,4 @@ completion = client.chat.completions.create(
     ]
 )
 
-# Print only the response text
 print(completion.choices[0].message.content)

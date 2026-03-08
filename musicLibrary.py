@@ -1,8 +1,8 @@
 music = {
-    "Tum Ho": "https://www.youtube.com/watch?v=gkCKTuR-ECI&list=RDgkCKTuR-ECI&start_radio=1",
-    "Pal Pal": "https://www.youtube.com/watch?v=8of5w7RgcTc&list=RD8of5w7RgcTc&start_radio=1",
-    "I Think They Called This Love": "https://www.youtube.com/watch?v=e1mOmdykmwI&list=RDe1mOmdykmwI&start_radio=1",
-    "Finding Her": "https://www.youtube.com/watch?v=3Cp2QTBZAFQ&list=RD3Cp2QTBZAFQ&start_radio=1"
+    "tum ho": "https://www.youtube.com/watch?v=gkCKTuR-ECI&list=RDgkCKTuR-ECI&start_radio=1",
+    "pal pal": "https://www.youtube.com/watch?v=8of5w7RgcTc&list=RD8of5w7RgcTc&start_radio=1",
+    "i think they called this love": "https://www.youtube.com/watch?v=e1mOmdykmwI&list=RDe1mOmdykmwI&start_radio=1",
+    "finding her": "https://www.youtube.com/watch?v=3Cp2QTBZAFQ&list=RD3Cp2QTBZAFQ&start_radio=1"
 }
 
 
